@@ -1,5 +1,5 @@
 <h1 align="left">
-  Olá mundo!👋🏻 Me chamo Peterson
+  Olá mundo!👋🏻
 </h1>
 
 ### 🚀 Desenvolvedor Java | SpringBoot
